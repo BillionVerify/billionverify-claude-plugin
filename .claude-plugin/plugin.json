@@ -1,0 +1,20 @@
+{
+  "name": "billionverify",
+  "displayName": "BillionVerify",
+  "version": "1.0.0",
+  "description": "Verify email addresses with BillionVerify: single addresses or batches of up to 50, verification history and statistics, credit balance, job results and webhooks.",
+  "author": {
+    "name": "BillionVerify",
+    "email": "support@billionverify.com",
+    "url": "https://billionverify.com"
+  },
+  "homepage": "https://billionverify.com/mcp",
+  "repository": "https://github.com/BillionVerify/billionverify-claude-plugin",
+  "license": "MIT",
+  "keywords": ["email verification", "email validation", "deliverability", "list cleaning"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://billionverify.com/docs/ai-guides/mcp",
+  "supportUrl": "https://billionverify.com/contact",
+  "privacyPolicyUrl": "https://billionverify.com/privacy",
+  "termsOfServiceUrl": "https://billionverify.com/terms"
+}

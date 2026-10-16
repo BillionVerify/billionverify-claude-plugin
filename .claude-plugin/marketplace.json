@@ -1,0 +1,17 @@
+{
+  "name": "billionverify",
+  "owner": {
+    "name": "BillionVerify",
+    "email": "support@billionverify.com"
+  },
+  "metadata": {
+    "description": "BillionVerify email verification for Claude."
+  },
+  "plugins": [
+    {
+      "name": "billionverify",
+      "source": "./",
+      "description": "Verify email addresses with BillionVerify from Claude."
+    }
+  ]
+}

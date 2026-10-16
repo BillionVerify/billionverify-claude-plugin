@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "billionverify": {
+      "type": "http",
+      "url": "https://mcp.billionverify.com/mcp"
+    }
+  }
+}
