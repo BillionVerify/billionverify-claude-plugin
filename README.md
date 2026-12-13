@@ -2,7 +2,7 @@
 
 Verify email addresses from Claude before you send to them. This plugin connects Claude to BillionVerify's hosted MCP server and adds a skill that tells Claude which verification tool to use and how to report the results.
 
-Need to verify an email without Claude? The [BillionVerify Email Checker](https://billionverify.com/email-checker) is free and needs no sign-up: paste one address for a live SMTP mailbox and catch-all check (up to 20 a day), or paste or upload up to 1,000 addresses to screen format, domain mail records, disposable domains, role names and typos.
+Need to verify an email without Claude? The [BillionVerify Email Checker](https://billionverify.com/email-checker) is free and needs no sign-up: paste one address for a live SMTP mailbox and catch-all check (up to 20 a day), or paste or upload unlimited lists of up to 1,000 addresses each to screen format, domain mail records, disposable domains, role names and typos.
 
 ## Install
 
